@@ -4,6 +4,14 @@ Mod type: Kitchen
 
 Items contained: 18
 
-Presumed release date: 
+Start date: 4-1-19
 
-Projected Release date:
+Presumed release date: 12-1-19
+
+Projected Release date: N/A
+
+Mod Stage: Drawing Board/Sketching
+_________________________________________________________________________________
+Mods completed: 0
+
+Mod type(s): N/A
