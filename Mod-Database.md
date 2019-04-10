@@ -2,7 +2,7 @@ Mods in progress: 1
 
 Mod type: Kitchen
 
-Items contained: 19
+Items contained: 18
 
 Start date: 4-1-19
 
