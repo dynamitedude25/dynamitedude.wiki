@@ -1,2 +1,2 @@
 Welcome to the dynamitedude wiki!
-My friends in I are interested in coding and are trying to create an ultimate Minecraft furniture mod!
+My friends in I are interested in coding and are trying to create an ultimate Minecraft furniture mod! The project will be released in waves of mods including the: Kitchen section, Food section, Dining section, Living section, Tech section, 
