@@ -1,7 +1,11 @@
-This will show you the status of the kitchen mod.                                                              
+Items in drawing board: 15
 
-Name of item--|Blender---|                               
+Items in sketching: 3
+                                                         
+Items in designing: 0
+   
+Items in coding: 0
+
+Items finished: 0
               
-Stage of item--|Sketching|                                  
               
-Priority level---|regular----|                       
